@@ -1,5 +1,7 @@
 # The local limit of sublinear preferential attachment graphs with fixed out-degree
 
+Zenodo: [doi:10.5281/zenodo.24127160](https://doi.org/10.5281/zenodo.24127160) (all versions).
+
 Yitzchak Shmalo, November 2026.
 
 Every new vertex sends m >= 2 edges to the existing vertices. The endpoints are chosen one after another with
