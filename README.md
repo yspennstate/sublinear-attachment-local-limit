@@ -24,7 +24,7 @@ f(k)/k -> gamma > 0, unbounded increments or inf f = 0 are not covered.
 
 ## Files
 
-- `sublinear_attachment.pdf`, `sublinear_attachment.tex`, `sec_*.tex`: the paper.
+- [`sublinear_attachment.pdf`](sublinear_attachment.pdf), `sublinear_attachment.tex`, `sec_*.tex`: the paper.
 - `code/sim_check.py`: simulation of the process and comparison with the limits
   (`python sim_check.py 1000000 11 out.json`).
 - `data/sim_1e6_s*.json`: outputs of four runs with n = 10^6 (seeds 11, 12, 21, 22), used in Table 1.
